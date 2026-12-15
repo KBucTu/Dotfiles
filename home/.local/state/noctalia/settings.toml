@@ -1,0 +1,105 @@
+config_version = 20
+
+[bar.default]
+background_opacity = 0.0
+border = "surface"
+center = [ "group:g5" ]
+compositor_blur = false
+concave_edge_corners = false
+end = [ "group:g6", "group:g2", "group:g3", "session" ]
+margin_edge = 5
+margin_ends = 10
+padding = 15
+radius = 80
+shadow = false
+smart_auto_hide = true
+start = [ "control-center", "group:g4", "group:g1" ]
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "volume", "media", "bluetooth" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g2"
+    members = [ "tray", "network" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g3"
+    members = [ "brightness", "battery" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g4"
+    members = [ "launcher", "wallpaper", "workspaces" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g6"
+    members = [ "notifications" ]
+    opacity = 1.0
+    padding = 6.0
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "surface_container"
+    id = "g5"
+    members = [ "clock", "date" ]
+    opacity = 1.0
+    padding = 6.0
+
+[dock]
+auto_hide = true
+enabled = true
+position = "bottom"
+radius = 20
+reserve_space = false
+show_running = true
+smart_auto_hide = false
+
+[shell]
+card_borders = false
+screen_time_enabled = false
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "hyprland", "kitty" ]
