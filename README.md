@@ -24,6 +24,7 @@
 | `#FFB3AF` | `#82CFFF` | `#B3C5FF` |
 | ![Красный контур курсора](docs/screenshots/sunset-pointer.png) | ![Голубой контур курсора](docs/screenshots/sea-pointer.png) | ![Синий контур курсора](docs/screenshots/light-pointer.png) |
 | Moga Neon Red | Moga Neon Sky | Moga Neon Blue |
+| [Обои с городом](https://github.com/dharmx/walls/blob/main/architecture/a_city_skyline_with_mountains_in_the_background.png) | [Обои с морем](https://github.com/dharmx/walls/blob/main/m-26.jp/a_beach_with_trees_and_flowers.jpg) | [Обои с маяком](https://github.com/dharmx/walls/blob/main/m-26.jp/a_lighthouse_with_a_large_cloud_of_pink_clouds.jpg) |
 
 Нажмите на снимок, чтобы рассмотреть панель. Под каждым кадром показаны акцент Noctalia и курсор крупным планом. В авторском сеансе локальный шаблон `cursor-theme` подбирает установленный вариант Moga Neon с ближайшим цветовым тоном. Поэтому оттенок контура может немного отличаться от акцента панели.
 
