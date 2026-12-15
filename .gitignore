@@ -27,3 +27,10 @@
 !/home/.config/wofi/config
 !/home/.config/wofi/style.css
 !/home/.local/state/noctalia/settings.toml
+!/docs/screenshots/picker.png
+!/docs/screenshots/sunset.png
+!/docs/screenshots/sea.png
+!/docs/screenshots/light.png
+!/docs/screenshots/sunset-pointer.png
+!/docs/screenshots/sea-pointer.png
+!/docs/screenshots/light-pointer.png
