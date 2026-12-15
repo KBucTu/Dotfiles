@@ -1,4 +1,4 @@
-# Arch Linux · Hyprland + Noctalia
+# Arch Linux | Hyprland + Noctalia
 
 Рабочий стол на Wayland с мозаичной раскладкой Dwindle, панелью Noctalia и полупрозрачным терминалом Kitty. В комплекте есть меню Wofi, настройки Fish и блокировка экрана через Hypridle и Hyprlock.
 
